@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <div class="brand">Gem Bunagan</div>
+  <meta name="description" content="Portfolio of Gem Bunagan — BSIT student, web dev enthusiast, aspiring AI & cybersecurity engineer." />
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://kit.fontawesome.com/631082c3b4.js" crossorigin="anonymous" defer></script>
+</head>
+<body>
+  <nav class="navbar" aria-label="Primary">
+    <div class="brand">Gem Bunagan</div>
+    <div class="nav-links" id="navLinks">
+      <a href="#home" data-target="home" class="active">Home</a>
+      <a href="#about" data-target="about">About</a>
+      <a href="#projects" data-target="projects">Projects</a>
+      <a href="#contact" data-target="contact">Contact</a>
+      <span id="navHighlight"></span>
+    </div>
+  </nav>
+
+  <header id="home">
+    <div class="hero">
+      <div class="hero-left">
+        <h1>Hello — I'm Gem.</h1>
+        <div class="typing" id="typing">Web developer · Problem solver · Athlete</div>
+        <p class="sub-lead">Quick hits: Computer System Servicing background, internship experience, freeCodeCamp projects and small web apps.</p>
+        <div class="cta-row">
+          <a class="btn" href="#projects">See projects</a>
+          <a class="btn secondary" href="#contact">Let's talk</a>
+        </div>
+      </div>
+
+      <aside class="card">
+        <div class="avatar">
+          <img src="images/titi.jpg" alt="Gem Bunagan profile photo">
+        </div>
+        <div class="card-info">
+          <div class="name">Gem Bunagan</div>
+          <div class="job">BSIT Student • Beginner Dev</div>
+          <div class="socials">
+            <a class="pill" href="https://www.facebook.com/jangemjem/" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a>
+            <a class="pill" href="https://x.com/hosekigem_" target="_blank"><i class="fab fa-x-twitter"></i> X</a>
+            <a class="pill" href="https://www.instagram.com/jw.hra/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p class="lead">Hi — I’m Gem from the Philippines. I love building small web projects, learning new tools, and solving problems. My background includes computer servicing, programming in school, and an internship at Kingdom University. I’m currently learning more about web systems, AI, and cybersecurity.</p>
+      
+      <div class="links">
+        <a class="pill" href="#"><i class="fas fa-file-alt"></i> Resume</a>
+        <a class="pill" href="https://ph.linkedin.com/in/janbunagan" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a class="pill" href="https://github.com/JGem0411" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="project">
+          <img src="https://i.quotev.com/img/q/u/17/5/2/zhao2fhnad.jpg" alt="Medic Tribute Page">
+          <div class="meta">
+            <h3>Medic Tribute Page</h3>
+            <p>Responsive tribute layout.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="https://logopond.com/logos/8f7974d25982c51e96f515f189fa1b71.png" alt="Product Landing">
+          <div class="meta">
+            <h3>Product Landing Page</h3>
+            <p>Semantic HTML & CSS landing page.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="https://i2.wp.com/www.foodrepublic.com/wp-content/uploads/2012/03/033_FR11785.jpg?fit=1000%2C665&ssl=1" alt="Burger Survey">
+          <div class="meta">
+            <h3>Burger Survey Form</h3>
+            <p>Interactive form example.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="images/Screenshot 2024-05-26 140157.png" alt="Technical Documentation">
+          <div class="meta"><h3>Technical Documentation</h3><p>Project docs layout.</p></div>
+        </article>
+
+        <article class="project">
+          <img src="images/Screenshot 2024-05-26 151857.png" alt="RPG Main Menu">
+          <div class="meta"><h3>Javascript RPG</h3><p>Small DOM-based game.</p></div>
+        </article>
+
+        <article class="project">
+          <img src="images/Screenshot 2024-05-26 152413.png" alt="Calculator">
+          <div class="meta"><h3>Javascript Calculator</h3><p>Classic calculator UI.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div>
+          <p class="lead">Want to work together or ask about a project? Hit me up on socials or send an email.</p>
+          <div class="links">
+            <a class="pill" href="mailto:jan@example.com"><i class="fas fa-envelope"></i> Email</a>
+            <a class="pill" href="tel:+639000000000"><i class="fas fa-phone"></i> Phone</a>
+            <a class="pill" href="https://gembudgettracker.netlify.app/" target="_blank">Budget Tracker</a>
+          </div>
+        </div>
+
+        <form class="contact-card" id="contactForm">
+          <label for="name">Name</label>
+          <input id="name" name="name" required>
+
+          <label for="msg">Message</label>
+          <textarea id="msg" name="message" rows="4" required></textarea>
+
+          <div class="form-buttons">
+            <button type="submit" class="btn">Send</button>
+            <button type="button" class="btn" id="clearBtn">Clear</button>
+          </div>
+          <p id="formStatus"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Gem Bunagan — Made with curiosity & coffee.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
